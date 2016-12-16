@@ -1,1 +1,1 @@
-Welcome to the Eternal-Singularity wiki!
+Welcome to the Eternal Singularity Wiki!
